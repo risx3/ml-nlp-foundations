@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Data & models
+train_foo.csv
+*.h5
+
+# Captured gesture images (keep folders but ignore contents)
+gestures/*/*.jpg
+
+# Media
+Application.mp4
