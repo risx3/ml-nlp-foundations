@@ -4,11 +4,6 @@ A consolidated archive of early machine learning, deep learning, and NLP
 coursework/practice projects (2018–2020) — CNNs, classical ML, and NLP
 fundamentals built while learning the field.
 
-For current production and GenAI/agentic work, see:
-- [qraftai](https://github.com/risx3/qraftai) — async RAG SDK
-- [ai-dev-team](https://github.com/risx3/ai-dev-team) — multi-agent coding system
-- [Multi-Agent-Data-Scientist](https://github.com/risx3/Multi-Agent-Data-Scientist)
-
 ## Index
 
 | Area | Projects | Techniques |
